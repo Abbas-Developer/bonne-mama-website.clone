@@ -1,0 +1,473 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./src/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="./src/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <link rel="icon" type="image/x-icon" href="./assets/images/bonne-maman-favicon.png">
+    <title>Bonne Maman clone</title>
+</head>
+
+<body>
+    <!-- header started -->
+
+    <header class="bg-[white] w-ful flex justify-center flex-col items-center py-2.5 sticky">
+
+        <!-- 1st navbar started -->
+
+        <nav class="w-[1085px] h-20  grid grid-cols-3 justify-center items-center">
+            <div class="justify-self-start h-full mt-1.5 DMsans">
+                <a href="" class="text-[#4d4d4d] text-[0.8rem] ">Contact us</a>
+            </div>
+            <div class="justify-self-center">
+                <img class="h-[30px]" src="./assets/images/Logo.avif" alt="bonnemaman logo">
+
+            </div>
+            <div class="flex justify-end gap-2.5 items-center self-start mt-1.5 DMsans">
+                <span
+                    class=" w-[120px] text-[#4d4d4d] flex justify-center gap-2 items-center border border-[#e1e1e1] bg-[#fbfaf9] px-2.5 py-2 rounded-[5px]">
+                    <i class="fa-solid fa-magnifying-glass "></i>
+                    Search
+                </span>
+                <div class="text-[#4d4d4d] text-[1.2rem] w-[100px] flex justify-center gap-2">
+                    <i class="fa-solid fa-location-dot "></i>
+                    <i class="fa-solid fa-user"></i>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </div>
+        </nav>
+
+        <!-- 1st navbar ended  -->
+
+        <!-- 2nd navber started  -->
+
+        <nav class="w-[1085px] h-14 flex justify-center items-center ">
+            <ul class="flex justify-around w-[1085px] gap-2.5 text-[0.9rem] DMsans">
+                <li class="marker cursor-pointer">Shop All</li>
+                <li class="marker cursor-pointer text-[#d92926] font-semibold">Advent Calendar</li>
+                <li class="marker cursor-pointer">E-Shop & Gifts</li>
+                <li class="marker cursor-pointer text-[#d92926] font-semibold">Holiday Gift Guide</li>
+                <li class="marker cursor-pointer">New Concored Grape</li>
+                <li class="marker cursor-pointer">Recipes</li>
+                <li class="marker cursor-pointer">DIY & Tips</li>
+                <li class="marker cursor-pointer">Product Information</li>
+                <li class="marker cursor-pointer">Our Story</li>
+            </ul>
+        </nav>
+
+        <!-- 2nd navbar ended  -->
+
+    </header>
+
+    <!-- header ended -->
+
+    <!-- main started  -->
+    <main>
+
+        <!-- section-1 started  -->
+
+        <section id="section-1">
+
+            <div class="carousel w-full ">
+                <div id="slide1" class="carousel-item relative w-full">
+                    <img src="./assets/images/imagine-1.png" class="w-full" />
+                    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-end">
+                        <a href="#slide2" class="btn btn-circle">❯</a>
+                    </div>
+                </div>
+
+
+
+                <div id="slide2" class="carousel-item relative w-full">
+                    <img src="./assets/images/imagine-2.png" class="w-full" />
+                    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                        <a href="#slide1" class="btn btn-circle">❮</a>
+                        <a href="#slide3" class="btn btn-circle">❯</a>
+                    </div>
+                </div>
+
+
+
+                <div id="slide3" class="carousel-item relative w-full">
+                    <img src="./assets/images/imagine-3.png" class="w-full" />
+                    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                        <a href="#slide2" class="btn btn-circle">❮</a>
+                        <a href="#slide4" class="btn btn-circle">❯</a>
+                    </div>
+                </div>
+
+
+
+                <div id="slide4" class="carousel-item relative w-full">
+                    <img src="./assets/images/imagine-4.png" class="w-full" />
+                    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                        <a href="#slide3" class="btn btn-circle">❮</a>
+
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- section-1 ended  -->
+
+        <!-- section-2 started  -->
+
+        <section id="section-2">
+
+            <p class="times text-center text-[2rem]">Shop by <span class="font-normal maman text-[5rem]">occasion</span>
+            </p>
+
+            <div class="group-3 flex justify-center  gap-3.5">
+
+                <div class="group-item  w-[172px] h-[172px]">
+                    <div id="ani1"></div>
+                    <p class="mt-3.5 text-center times">Thank You</p>
+                </div>
+
+                <div class="group-item  w-[172px] h-[172px]">
+                    <div id="ani2"></div>
+                    <p class="mt-3.5 text-center times">Birthday</p>
+                </div>
+
+                <div class="group-item  w-[172px] h-[172px]">
+                    <div id="ani3"></div>
+                    <p class="mt-3.5 text-center times">Congratulations</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- section-2 ended  -->
+        <br>
+        <br>
+        <br>
+        <hr class="text-[grey]">
+        <!-- section-3 started  -->
+
+        <section id="section-3 ">
+            <p class="lora text-[1.5rem] my-16 text-center">
+                <img class="relative top-2 left-75" src="./assets/images/tea_time.svg" alt="">
+                Delicious Fall recipes with Bonne Maman
+            </p>
+
+            <div class="flex gap-3.5 justify-center">
+                <div class="w-[444px] h-[555px]">
+                    <div id="image-t1"></div>
+                </div>
+
+                <div class="w-[444px] h-[555px]">
+                    <div id="image-t2"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- section-3 ended  -->
+
+        <!-- section-4 started  -->
+
+        <section id="section-4">
+            <p class="times text-[2rem] mt-10 mb-2.5 text-center">
+
+                Unique <span class="maman text-[4.5rem]">gift</span>
+            </p>
+            <div class="h-full flex justify-center gap-4">
+
+                <div class="h-[257px] w-[257px]">
+                    <div id="img-group-1">
+                        <div id="img-group-hover">
+                            <button class="btn-top">
+                                Limited Edition
+                            </button>
+                            <button class="btn-bottom">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    <p class="lora times text-[1rem]">New 2025 Limited Edition Advent Calendar</p>
+                    <span class="text-[grey] DMsans">$59.99</span>
+                </div>
+
+                <div class="h-[257px] w-[257px]">
+                    <div id="img-group-2">
+                        <div id="img-group-hover">
+                            <button class="btn-top">
+                                Out of Stock
+                            </button>
+                            <button class="btn-bottom">
+                                Notify me when back in stock
+                            </button>
+                        </div>
+                    </div>
+                    <p class="lora times text-[1rem]">Sampler Gift Tin</p>
+                    <span class="text-[grey] DMsans">$26.99</span>
+                </div>
+
+                <div class="h-[257px] w-[257px]">
+                    <div id="img-group-3">
+                        <div id="img-group-hover">
+                            <button class="btn-top">
+                                Web exclusive
+                            </button>
+                            <button class="btn-bottom">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    <p class="lora times text-[1rem]">Made For You Gift Set</p>
+                    <span class="text-[grey] DMsans">$21.99</span>
+                </div>
+
+                <div class="h-[257px] w-[257px]">
+                    <div id="img-group-4">
+                        <div id="img-group-hover">
+                            <button class="btn-top">
+                                New
+                            </button>
+                            <button class="btn-bottom">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    <p class="lora times text-[1rem]">"Love Notes" Gift Set</p>
+                    <span class="text-[grey] DMsans">$23.99</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- section-4 ended  -->
+
+        <!-- section-5 started  -->
+
+        <section class="w-full h-[631px] relative " id="section-5">
+
+            <div class="big-imag mt-20 relative p-3.5">
+
+                <a href="https://bonnemaman.us/products/raspberry-tartlets-1">
+
+                    <div class="flex items-end sticky top-[80%] ml-3.5">
+                        <div class="h-[130px] w-[400px] bg-[white] flex pl-3 cursor-pointer">
+                            <img src="./assets/images/TartletRaspberry-tablet.avif" alt="tablet image">
+                            <div class="ml-2.5 bg-white h-[130px] flex flex-col">
+                                <p class="lora mt-12">Raspberry Tarlets</p>
+                                <span class="text-[grey]">$6.49</span>
+                            </div>
+
+                            <div class="flex justify-end items-end p-4 w-28">
+
+                                <div
+                                    class="mb-2.5 ml-9 rounded-[100%] border border-[grey] h-[30px] w-[30px] flex justify-center items-center">
+
+                                    <i class="fa-solid fa-cart-plus"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+
+
+
+        </section>
+
+        <br>
+        <br>
+        <!-- section-5 ended  -->
+
+
+
+        <!-- section-6 started  -->
+        <section id="seciton-6 w-ful">
+            <img class="w-full" src="./assets/images/imagination.png" alt="imagination">
+            <div class="flex justify-center gap-4 py-5 text-[0.8rem] text-[grey] DMsans">
+                <p>Gift with Preserves</p>
+                <p>Nut Chocolate Spread</p>
+            </div>
+        </section>
+        <!-- section-6 ended  -->
+        <hr>
+
+        <!-- section-7 started  -->
+
+        <section id="section-7">
+
+            <div class="flex justify-center flex-col items-center my-16">
+                <h1 class="times text-[2rem]">Join the Bonne Maman <span class="maman text-[4.1rem]">community</span>
+                </h1>
+                <p class="text-[0.9rem] w-[271px] text-center DMsans text-[#4d4d4d]">Add a touch of sweetness to your
+                    everyday life: recipes, exclusives and many other surprises to be
+                    found with Bonne Maman
+
+                </p>
+                <br>
+                <a href="https://www.instagram.com/bonnemaman_us">
+
+                    <button
+                        class="bg-[#D92926] hover:bg-[#b92421] w-[228px] h-[50px] text-[0.9rem] text-[white] rounded-[5px] DMsans flex justify-center items-center"><i
+                            class="fa-brands fa-instagram text-[18px] gap-1"></i> Discover our Instagram</button>
+                </a>
+
+                <div class="w-full h-[217px] flex justify-center relative mt-14">
+                    <div class="bg-img-1 bg-img w-[217px] h-[217px] cursor-pointer">
+                        <div
+                            class="w-full h-full  flex justify-center items-center text-[1.6rem] bg-[#00000000] text-[#00000000] hover:bg-[#00000080] hover:text-[white]">
+                            <i class="fa-brands fa-instagram"></i>
+                        </div>
+                    </div>
+                    <div class="bg-img-2 bg-img w-[217px] h-[217px] cursor-pointer">
+                        <div
+                            class="w-full h-full  flex justify-center items-center text-[1.6rem] bg-[#00000000] text-[#00000000] hover:bg-[#00000038] hover:text-[white]">
+                            <i class="fa-brands fa-instagram"></i>
+                        </div>
+                    </div>
+                    <div class="bg-img-3 bg-img w-[217px] h-[217px] cursor-pointer">
+                        <div
+                            class="w-full h-full  flex justify-center items-center text-[1.6rem] bg-[#00000000] text-[#00000000] hover:bg-[#00000080] hover:text-[white]">
+                            <i class="fa-brands fa-instagram"></i>
+                        </div>
+                    </div>
+                    <div class="bg-img-4 bg-img w-[217px] h-[217px] cursor-pointer">
+                        <div
+                            class="w-full h-full  flex justify-center items-center text-[1.6rem] bg-[#00000000] text-[#00000000] hover:bg-[#00000080] hover:text-[white]">
+                            <i class="fa-brands fa-instagram"></i>
+                        </div>
+                    </div>
+                    <div class="bg-img-5 bg-img w-[217px] h-[217px] cursor-pointer">
+                        <div
+                            class="w-full h-full  flex justify-center items-center text-[1.6rem] bg-[#00000000] text-[#00000000] hover:bg-[#00000080] hover:text-[white] ">
+                            <i class="fa-brands fa-instagram"></i>
+                        </div>
+                    </div>
+
+
+                    <button
+                        class="absolute top-[100px] bg-[white] hover:bg-[#b1b1b1] w-12 h-12 rounded-[100%] flex justify-center items-center text-[#3f3f3f] left-10"><i
+                            class="text-[2rem] fa-solid fa-angle-left"></i></button>
+                    <button
+                        class="absolute top-[100px] bg-[white] hover:bg-[#b1b1b1] w-12 h-12 rounded-[100%] flex justify-center items-center text-[#3f3f3f] right-10"><i
+                            class="text-[2rem] fa-solid fa-angle-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- section-7 endted  -->
+
+        <!-- section-8 started  -->
+        <section id="section-8" class="flex flex-col items-center justify-center">
+            <h1 class="maman text-[4.1rem] text-center">Customers reviews</h1>
+            <img class="w-[60%] " src="./assets/images/feed-backs-image.png" class="cursor-pointer" alt="image">
+            <br>
+            <br>
+            <img class="w-[60%] " src="./assets/images/delivery.png" alt="">
+
+
+
+        </section>
+
+        <!-- section-8 ended  -->
+
+
+
+    </main>
+
+    <!-- main ended  -->
+
+    <!-- footer started  -->
+    <footer>
+        <section id="footer-1" class="flex py-12 px-5 border border-[#c7c7c7]">
+            <!-- left side  -->
+            <div class="w-[45%]">
+                <p class="lora text-[1.1rem] mb-3">Subscribe to our newsletter</p>
+                <h1 class="text-[1.9rem] lora leading-10">Discover our
+                    <span class="text-[4.1rem] maman">latest </span>
+                </h1>
+                <h1 class="text-[1.9rem] lora leading-10"><span class="text-[4.1rem] maman"> offers</span>
+                    in your mailbox
+                </h1>
+                <div class="relative w-[350px]">
+
+                    <input class="mt-2.5 h-[53px] w-[301px] p-4 border border-[grey] rounded-sm bg-[#eeeeee]"
+                        type="email" name="email" id="email" placeholder="Enter your e-mail address">
+                    <i class="fa-solid fa-arrow-right absolute right-16 top-7 text-[grey]"></i>
+                </div>
+            </div>
+
+            <!-- right side  -->
+            <div class="w-[55%] ">
+                <div class="topside flex justify-around">
+                    <div class="h-48">
+                        <h1 class="lora">The brand</h1>
+                        <ul class="mt-5 h-[100px] text-[0.9rem] text-[grey] flex flex-col justify-start gap-2">
+                            <li>Our Story</li>
+                            <li>Product information</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h1 class="lora">Customer Service</h1>
+                        <ul class="mt-5 h-[100px] text-[0.9rem] text-[grey] flex flex-col justify-around">
+                            <li>FAQ</li>
+                            <li>Contact</li>
+                            <li>Accessibility</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h1 class="lora">Our Shoppable <br> Products</h1>
+                        <ul class="mt-5 h-[120px] text-[0.9rem] text-[grey] flex flex-col justify-around">
+                            <li>Bonne Maman Sampler
+                                <br>Gift Tin
+                            </li>
+                            <li>Made For You</li>
+                            <li>Love Notes</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="ml-10 bottomside flex justify-start gap-3.5 cursor-pointer items-center ">
+                    <i class="hover:text-[red] text-[1.4rem] fa-brands fa-instagram"></i>
+                    <i class="hover:text-[red] text-[1.4rem] fa-brands fa-pinterest"></i>
+                    <i class="hover:text-[red] text-[1.4rem] fa-brands fa-youtube"></i>
+                    <i class="hover:text-[red] text-[1.4rem] fa-brands fa-facebook"></i>
+                    <div class="dropdown">
+                        <div tabindex="0" role="button" class="btn m-1 flex justify-center 
+                            items-center">United state <i class="fa-solid fa-angle-down"></i></div>
+                        <ul tabindex="-1" class="dropdown-content menu
+                         bg-base-100 rounded-box z-1 w-full p-2 shadow-sm">
+                            <li><a>Pakistan</a></li>
+                            <li><a>Iran</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="footer-2 " class="flex py-[50px] px-[25px]">
+            <div class="w-[45%] h-[120px] flex flex-col justify-around">
+                <img class="w-3xs" src="./assets/images/Logo.avif" alt="">
+                <p class="text-[0.85rem] text-[grey] ml-10 DMsans">Site by Colorz®- Copyright © 2025 Bonne Maman®</p>
+            </div>
+            <div class="w-[55%] h-[120px] flex flex-col justify-between items-center">
+                <p class="text-[0.92rem] DMsans text-[#666666] ">
+
+                    Made with premium ingredients, no high fructose corn syrup, no <br> additives or preservatives.
+                </p>
+                <ul class="flex gap-4 text-[#5c5c5c] text-[0.8rem]">
+                    <li class=" hover:text-[grey] cursor-pointer">Customer Online Agreement</li>
+                    <li class=" hover:text-[grey] cursor-pointer">Shipping Policy</li>
+                    <li class=" hover:text-[grey] cursor-pointer">Privacy policy</li>
+                </ul>
+            </div>
+
+        </section>
+        
+    </footer>
+
+    <!-- footer ended  -->
+
+</body>
+<script src="https://kit.fontawesome.com/0b93ff58c6.js" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</html>
